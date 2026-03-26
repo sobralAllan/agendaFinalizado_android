@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048617223741",
+    "project_id": "agendadesenvolvimento-7da11",
+    "storage_bucket": "agendadesenvolvimento-7da11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048617223741:android:40aab2b2184fd3c4f8cc54",
+        "android_client_info": {
+          "package_name": "com.sobral.agenda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_OPWXjhjQdB29OcJh0LUqgKCy0CpdjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
